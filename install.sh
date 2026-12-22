@@ -25,7 +25,7 @@ set -euo pipefail
 
 REPO="kratagyaagarwal2262/spec-to-ship"
 # Only used when the latest release cannot be looked up. Keep it on the newest tag.
-FALLBACK_VERSION="v1.0.0"
+FALLBACK_VERSION="v1.1.0"
 
 VERSION="${KIT_VERSION:-}"
 STATE="${SPEC_TO_SHIP_HOME:-$HOME/.spec-to-ship}"

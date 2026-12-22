@@ -12,6 +12,13 @@ reflections.
 
 You are improving the **environment the agent works in**, not the code it wrote.
 
+## One repeated mistake
+
+Where the user names one mistake (`/retro it keeps editing generated files`), skip the sweep: find
+its earlier occurrences in the commits, the review comments and the instruction files, then go
+straight to **The structural test** below. The same correction given twice is reason enough; it does
+not have to wait for the end of a round.
+
 ## Process
 
 1. Call the Skill tool with `writing-for-agents` for the writing standard before proposing any prose

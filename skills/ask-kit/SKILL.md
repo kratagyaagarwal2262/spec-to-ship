@@ -41,7 +41,7 @@ Each calls the right skills in the right order, so the person only has to know w
 | Feedback has come back from a client or tester | `/fk-feedback` |
 | A detour, or a change to how the app is built, that the plan did not foresee | `/fk-change` |
 | About to ship: store submission, tester build, or a backend cutover | `/fk-release` |
-| A round of work finished, and the next one should be shorter | `/retro` |
+| A round of work finished, and the next one should be shorter; or you have corrected the same mistake twice | `/retro`, naming the mistake where there is one |
 
 ## Tools
 
@@ -84,6 +84,10 @@ The rest run inside their command too:
 | Which model each kind of agent work runs on, what it costs, or putting builds on a cheaper model | `configure-models` | installing, `/fk-sprint close` |
 | One slice, test-first | `tdd` | `/fk-build` |
 | Prove it works, and name the rung | `verify` | `/fk-build` |
+| Give the project a skill that drives its running app | `create-verification-skill` | `verify` |
+| Keep that skill true to the app | `maintain-verification-skill` | `/fk-sprint qa` |
+| Try a layout or a set of rules before building it | `prototype-options` | `/fk-plan` |
+| Make a file that is hard to change easier to change | `deepen-modules` | `/fk-sprint close`, `plan-change` |
 | Review against conventions and spec | `code-review` | `/fk-build` |
 | Opening a pull request | `pr` | `/fk-build` |
 | What a release could break | `release-readiness` | `/fk-release` |

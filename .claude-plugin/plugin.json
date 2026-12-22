@@ -1,6 +1,6 @@
 {
   "name": "spec-to-ship",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Run a product and its engineering on any stack: propose, plan flow-sized sprints, build test-first, prove it works, take feedback, and ship.",
   "author": {
     "name": "Kratagya Devvratt Agarwal"
@@ -22,6 +22,8 @@
     "./skills/client-questionnaire",
     "./skills/code-review",
     "./skills/configure-models",
+    "./skills/create-verification-skill",
+    "./skills/deepen-modules",
     "./skills/diagnose-bug",
     "./skills/domain-glossary",
     "./skills/engineering-principles",
@@ -35,6 +37,7 @@
     "./skills/fk-sprint",
     "./skills/grill",
     "./skills/handoff",
+    "./skills/maintain-verification-skill",
     "./skills/merge-conflicts",
     "./skills/next-step",
     "./skills/plan-change",
@@ -44,6 +47,7 @@
     "./skills/project-proposal",
     "./skills/project-stack",
     "./skills/project-tracker",
+    "./skills/prototype-options",
     "./skills/prune-context",
     "./skills/release-readiness",
     "./skills/retro",
