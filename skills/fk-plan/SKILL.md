@@ -55,6 +55,10 @@ Call the Skill tool with `grill`. It interviews until every acceptance criterion
 every state the happy path skips (loading, empty, failure, first run, offline) has an answer. Terms
 that turn out to mean different things to different people go to `GLOSSARY.md` as they settle.
 
+Where one decision still cannot be settled by talking, because the user has to see a layout or try
+the rules to know, call the Skill tool with `prototype-options` and carry the answer into the
+criteria. Most features need none.
+
 Where the change has a screen and the app has no `docs/agents/design.md` yet, call the Skill tool
 with `project-stack`, asking for the client component's `design` slot, before moving on, so the
 screen is planned against a design language rather than invented during the build. Then call the

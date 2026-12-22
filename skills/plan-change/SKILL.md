@@ -46,7 +46,8 @@ is that it is cheap to throw away.
 
 Where a decision has more than one defensible answer, name the alternatives and pick one with a
 reason. Call the Skill tool with `engineering-principles` when the choice is between shapes rather
-than between behaviours.
+than between behaviours, and with `deepen-modules` when it is about where an interface goes or the
+change lands in a file that is already hard to change.
 
 ## 3. Sequence
 

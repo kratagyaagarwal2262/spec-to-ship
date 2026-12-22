@@ -403,6 +403,9 @@ Deciding the shape of a change while it is still cheap to change.
 - **[engineering-principles](./skills/engineering-principles/SKILL.md)**: Five principles that
   change how a change is shaped rather than what it does: root causes, subtraction, reader load,
   modelling the domain in types, and designing for the agent that changes it next.
+- **[prototype-options](./skills/prototype-options/SKILL.md)**: Build a throwaway prototype that
+  answers one design question, either several different layouts on a real page or a clickable model
+  of rules and states a non-developer can try.
 
 ### Build
 
@@ -421,6 +424,12 @@ Separating *does it work* from *is it written well*, and answering both out loud
   merge.
 - **[verify](./skills/verify/SKILL.md)**: Prove a change actually works before calling it done, by
   climbing a ladder of verification rungs in each component it touches and naming the rung reached.
+- **[create-verification-skill](./skills/create-verification-skill/SKILL.md)**: Generate a
+  project-local skill that launches the real app and drives it the way a user does, with a map of
+  its features and proof captured for each.
+- **[maintain-verification-skill](./skills/maintain-verification-skill/SKILL.md)**: Check a
+  project's verify skill and feature map against the current code and the running app, and correct
+  what drifted.
 - **[code-review](./skills/code-review/SKILL.md)**: Review changes on two independent axes: does the
   code follow the project's conventions and its stack's review baseline, and does it do what the
   spec asked.
@@ -438,6 +447,9 @@ The work that stops a codebase decaying between features.
 
 - **[merge-conflicts](./skills/merge-conflicts/SKILL.md)**: Resolve merge and rebase conflicts by
   intent, including the generated files and lockfiles that must be regenerated rather than merged.
+- **[deepen-modules](./skills/deepen-modules/SKILL.md)**: Find where a codebase is hard to change or
+  test, propose modules with more behaviour behind a smaller interface, and refactor the one the
+  user picks.
 
 ### Ship
 
@@ -496,8 +508,9 @@ stack, and that the installer and loop work.
 
 The alignment skills adapt `grilling`, `to-questionnaire`, `to-spec`, `domain-modeling`,
 `code-review`, `diagnosing-bugs`, `tdd`, `wizard`, `handoff`, `writing-for-agents`, `retro` and
-`pr` from **mattpocock/skills** (MIT); `pr` there credits Dex Horthy's `show-me` skill from
+`pr` from **mattpocock/skills** (MIT), and `prototype-options` and `deepen-modules` adapt its
+`prototype`, `improve-codebase-architecture` and `codebase-design`; `pr` there credits Dex Horthy's `show-me` skill from
 [humanlayer/skills](https://github.com/humanlayer/skills). The verification ladder,
 `release-readiness`, the harness generator and the principles adapt `create-verification-skill`,
-`prove-it-works`, `blast-radius`, `hillclimb`, `unslop` and the principle set from **pstack** (MIT).
-Both are worth reading in full.
+`maintain-verification-skill`, `prove-it-works`, `blast-radius`, `hillclimb`, `unslop` and the principle set from **pstack** (MIT).
+Both are worth reading in full. Their licence notices are in [LICENSES/](./LICENSES/).

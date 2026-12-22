@@ -77,6 +77,7 @@ Only what is wired. An empty row means the product does not do this.
 
 | Field | Value |
 |---|---|
+| Verification skill | `<none yet>` / `<path of the verify-<app> skill that drives the running app>` |
 | Test account | `<none — most flows need sign-in>` / `<where the credential is kept, never the credential>` |
 
 | Component | Known failing tests on a clean checkout |

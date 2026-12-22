@@ -115,10 +115,13 @@ Where the sprint is behind, name the ticket you would drop to save the goal.
 The gate between merged work and a build someone outside sees.
 
 1. Name the build: the commit on the main branch that the build will be cut from.
-2. Dispatch the `qa-engineer` agent with that commit, the sprint's milestone and the closed tickets.
+2. Where `docs/agents/project.md` names a Verification skill, call the Skill tool with
+   `maintain-verification-skill`, so QA does not test this sprint's screens from last sprint's map.
+   Its corrections are committed apart from the build.
+3. Dispatch the `qa-engineer` agent with that commit, the sprint's milestone and the closed tickets.
    It runs the analyzer and the suite against the baseline, proves each ticket's criteria at the
    highest rung the project can reach, and files every failure as a bug ticket in this sprint.
-3. Write the QA section of the sprint note: the commit, each ticket with the rung reached and its
+4. Write the QA section of the sprint note: the commit, each ticket with the rung reached and its
    result, and the bugs filed.
 
 The build passes when no open bug is filed against a ticket in this sprint. A pass goes out: tell
@@ -143,6 +146,9 @@ the user to run `/fk-release` with a tester group as the target. A fail goes bac
 7. Where `kit loop` built tickets this sprint, call the Skill tool with `configure-models` to read
    the cost report against the review rounds, and propose a model change only where the numbers
    support one.
+8. Name the three files this sprint's commits changed most. Where one also slowed a ticket or caused
+   a bug, offer to call the Skill tool with `deepen-modules` on it. What the user picks becomes a
+   ticket for a later sprint.
 
 Then tell the user to run `/retro` while the round is fresh. Where every Must feature of the current
 phase is now done, say so too: the phase is ready for `/fk-sprint uat` and `/fk-release`, and

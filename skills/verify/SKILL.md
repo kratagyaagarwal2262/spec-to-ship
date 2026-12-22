@@ -41,6 +41,11 @@ no harness has no integration rung yet.
    commands, and what each rung needs before it can run. Where no stack kit serves the component,
    `project-stack` answers from the row: its Check, then its Test, and the highest rung is a passing
    suite. Done when every component has its rungs and the highest one available is named.
+
+   Where `docs/agents/project.md` names a **Verification skill** for the component, call the Skill
+   tool with it for the rungs that need a running build. Where a claim needs one, neither that skill
+   nor the stack kit can drive the app, and the user is there to agree, offer to call the Skill tool
+   with `create-verification-skill`. Unattended, report the rung as unavailable.
 3. **Run the Check command for each component before climbing.** A dirty analyzer makes every higher
    rung ambiguous, so fix that first. Done when Check finishes clean.
 
